@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+# 原图和原视频只留在自己电脑里（里面有拍摄地点）
+photos/**
+!photos/*/
+!photos/*/.gitkeep
